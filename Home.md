@@ -25,6 +25,8 @@
 * Result Oriented
 * Leadership Process
 * Detailed Oriented
+* Team facilitator
+
 
 
 
