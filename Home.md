@@ -10,3 +10,4 @@
 * Defining, implementing and enforcing release acceptance criteria. 
 * Publish and coordinate in driving processes and procedures across all product teams.
 * Experience with quality methodologies including strong opinions on optimal ways to develop and execute regression, integration, exploratory and end-to end testing.
+* Should work very well in a distributed team
