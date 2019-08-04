@@ -24,6 +24,7 @@
 * Enforcing Standards
 * Result Oriented
 * Leadership Process
+* Detailed Oriented
 
 
 
