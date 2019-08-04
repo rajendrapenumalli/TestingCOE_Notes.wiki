@@ -12,4 +12,5 @@
 * Experience with quality methodologies including strong opinions on optimal ways to develop and execute regression, integration, exploratory and end-to end testing.
 * Should work very well in a distributed team
 * Implementing Performance, Scalability, Reliability testing initiatives
-* Hands on knowledge on resource monitoring,Memory,Thread,GC,GA, identifying performance bottlenecks, on-premise and SaaS models.
+* Hands on knowledge on resource monitoring,Memory,Thread,GC, identifying performance bottlenecks, on-premise and SaaS models.
+* SRE practices
