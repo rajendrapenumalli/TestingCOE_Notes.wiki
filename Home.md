@@ -32,6 +32,7 @@
 * Mentor , up-killing individuals
 * Involving in Active Upraisals
 *  Innovative Testing process called “Group Exploratory Testing”.
+* Formulating Test Strategy, Release Management Process, Test Process Improvement and Collecting Metrics.
 
 
 
