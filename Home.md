@@ -27,7 +27,7 @@
 * Detailed Oriented
 * Team facilitator
 * End to end planning and execution
-
+* Creating very dynamic and high energy teams
 
 
 
