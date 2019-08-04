@@ -11,3 +11,5 @@
 * Publish and coordinate in driving processes and procedures across all product teams.
 * Experience with quality methodologies including strong opinions on optimal ways to develop and execute regression, integration, exploratory and end-to end testing.
 * Should work very well in a distributed team
+* Implementing Performance, Scalability, Reliability testing initiatives
+* Hands on knowledge on resource monitoring,Memory,Thread,GC,GA, identifying performance bottlenecks, on-premise and SaaS models.
