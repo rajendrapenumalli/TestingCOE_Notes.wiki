@@ -26,6 +26,7 @@
 * Leadership Process
 * Detailed Oriented
 * Team facilitator
+* End to end planning and execution
 
 
 
