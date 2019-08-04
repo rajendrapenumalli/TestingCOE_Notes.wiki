@@ -9,3 +9,4 @@
 * Quality assessments of <Company> products, Test coverage and product sign off criteria in each phases of product development. 
 * Defining, implementing and enforcing release acceptance criteria. 
 * Publish and coordinate in driving processes and procedures across all product teams.
+* Experience with quality methodologies including strong opinions on optimal ways to develop and execute regression, integration, exploratory and end-to end testing.
