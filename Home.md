@@ -29,6 +29,7 @@
 * End to end planning and execution
 * Creating very dynamic and high energy teams
 * Identify Right Tools ,process and Practices for Right Automation Activities
+* Mentor , up-killing individuals
 
 
 
