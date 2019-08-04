@@ -1,1 +1,11 @@
-Welcome to the TestingCOE_Notes wiki!
+* Operation and delivery, prioritize the charter for COE.
+* Adoption of modern Test Automation
+* Adoption of Industry testing best practices company-wide globally
+* Effectively adopt Tooling/Processes.
+* Continue to enhance and modernize appropriate Test Automation Framework choices, evangelize and drive adoption
+* Drive the adoption of the Software Development Engineer in-Test (SDET) skill-set. 
+* Assist scrum teams in succeeding with in-sprint automation and subsequent test phases as to expedite release readiness with solid confidence in High Quality. 
+* Develop quality dashboards, which highlight the quality of release, provide predictability for production readiness and measurement of other quality metrics. 
+* Quality assessments of <Company> products, Test coverage and product sign off criteria in each phases of product development. 
+* Defining, implementing and enforcing release acceptance criteria. 
+* Publish and coordinate in driving processes and procedures across all product teams.
