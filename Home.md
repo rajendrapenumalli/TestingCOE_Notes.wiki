@@ -14,3 +14,15 @@
 * Implementing Performance, Scalability, Reliability testing initiatives
 * Hands on knowledge on resource monitoring,Memory,Thread,GC, identifying performance bottlenecks, on-premise and SaaS models.
 * SRE practices
+
+### Keywords
+* Guiding and Helping
+* Mentoring 
+* Managing & Leading
+* Continued excellence
+* Defining Standards
+* Enforcing Standards
+* Result Oriented
+
+ 
+
