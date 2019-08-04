@@ -23,6 +23,9 @@
 * Defining Standards
 * Enforcing Standards
 * Result Oriented
+* Leadership Process
+
+
 
  
 
